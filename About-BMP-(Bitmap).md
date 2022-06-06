@@ -15,9 +15,9 @@ A bitmap is a collection of structures containing a header, a logical palette, a
 | Reserved              |4     |
 | Data Offset           |4     |
 | Size                  |4     |
-| Width                 |4     |
+| Width (in pixels)     |4     |
 | Height (in pixels)    |4     |
-| Planes (in pixels)    |2     |
+| Planes                |2     |
 | Bit Count             |2     |
 | Compression           |4     | 
 | Image Size            |4     |
