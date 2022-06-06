@@ -1,6 +1,6 @@
 A bitmap is a collection of structures containing a header, a logical palette, and an array of bits. It is used to store images. (Microsoft)
 
-- The header contains detailed information of the device on which the rectangle of pixels was created, such as resolution of the device, dimensions of the rectangle, the size of the array of bits.
+- The header contains detailed information of the device on which the rectangle of pixels was created, such as resolution of the device, dimensions of the rectangle and the size of the array of bits.
 
 - The logical palette specifies the RGB intensity of values of each color in the display device.
 
