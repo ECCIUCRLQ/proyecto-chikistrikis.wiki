@@ -49,7 +49,7 @@ Bitmap files use the little-endian system to store its values. (Hiwarale)
 
 Bitmap files are often stored in a RAW format, this means that information is stored byte after byte, row by row. (Bourke)
 
-## More about bitmap
+## References
 
  [FILEFORMAT - BMP](https://docs.fileformat.com/image/bmp/)
 
