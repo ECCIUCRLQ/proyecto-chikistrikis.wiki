@@ -1,4 +1,4 @@
-# Welcome to the Chikistrikis project wiki!
+Welcome to the Chikistrikis project wiki!
 
-## Here you can find important terms to understand our project!
+Here you can find important terms to understand our project!
 
