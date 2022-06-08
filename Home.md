@@ -4,10 +4,10 @@ Here you can find important concepts and topics to understand our project.
 
 ## Contents
 
-[Bitmap images](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/About-BMP-(Bitmap))
+* [Bitmap images](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/About-BMP-(Bitmap))
 
-[PCI devices](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/PCI-devices)
+* [PCI devices](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/PCI-devices)
 
-[DML Programming](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/DML-Programming)
+* [DML Programming](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/DML-Programming)
 
 [Return to README](https://github.com/ECCIUCRLQ/proyecto-chikistrikis)
