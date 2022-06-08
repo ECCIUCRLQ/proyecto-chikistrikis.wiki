@@ -11,7 +11,13 @@ Parameters are compile-time constant-valued object members, the value of the par
 
 A parameter can be set to a value of any of the following types:
 
-    integer, float, string, bool, list, reference or undefined. 
+    * Integer
+    * Float
+    * String
+    * Bool
+    * List
+    * Reference
+    * Undefined 
 
 The **param** keyword must be used to declare the parameters.
 
