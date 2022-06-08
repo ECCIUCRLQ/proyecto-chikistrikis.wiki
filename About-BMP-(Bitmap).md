@@ -28,7 +28,7 @@ A bitmap is a collection of structures containing a header, a logical palette, a
 
 ## Color depth
 
-Color depth measures an individual image pixel to accurately represent colors. It is measured in bits-per-pixel or bpp. (Hiwarale)
+Color depth measures an individual image's pixel to accurately represent colors. It is measured in bits-per-pixel or bpp. (Hiwarale)
 
 BMP supports from 1-bit and up to 32-bit color depth.
 
