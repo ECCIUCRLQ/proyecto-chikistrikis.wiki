@@ -51,11 +51,11 @@ Bitmap files are often stored in a RAW format, this means that information is st
 
 ## References
 
- [FILEFORMAT - BMP](https://docs.fileformat.com/image/bmp/)
+ [FILEFORMAT. - BMP](https://docs.fileformat.com/image/bmp/)
 
  [Hiwarale, U. - Bits to Bitmaps: A simple walkthrough of BMP Image Format](https://medium.com/sysf/bits-to-bitmaps-a-simple-walkthrough-of-bmp-image-format-765dc6857393)
 
- [Microsoft. About Bitmap](https://docs.microsoft.com/en-us/windows/win32/gdi/about-bitmaps)
+ [Microsoft. - About Bitmap](https://docs.microsoft.com/en-us/windows/win32/gdi/about-bitmaps)
 
  [Liesch, M. - THE BMP FILE FORMAT](http://www.ece.ualberta.ca/~elliott/ee552/studentAppNotes/2003_w/misc/bmp_file_format/bmp_file_format.htm)
 
