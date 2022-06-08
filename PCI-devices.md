@@ -23,3 +23,38 @@ Bit 31 is used to determine when accesses to CONFIG_DATA should be translated to
 The PCI Express is a backwards compatible, high performance, and general purpose I/O interconnect bus designed for a range of computing platforms (OSDev.org). Unlike the PCI, it uses a serial interface. 
 
 The PCI Express bus extends the configuration space from 256 bytes to 4096 bytes and these have to be accessed using an enhanced configuration mechanism. In this mechanism, the memory address determines the segment group.
+
+## PCI Device Structure
+
+The PCI Specification defines the organization of the 256-byte Configuration Space registers and imposes a specific template for the space (OSDev.org). Images 2 and 3 show the two possible layouts of the 256-byte configuration space. 
+
+![Header0x0](https://user-images.githubusercontent.com/104535194/172528729-d66878d9-c392-4fef-a32c-8b8df372afa9.png)
+
+Image 2: Header type 0x0
+
+![Header0x1](https://user-images.githubusercontent.com/104535194/172528802-b6260d66-7e6e-4bf4-ab0e-9f0f302ffac2.png)
+
+Image 3: Header type 0x1 (PCI-to-PCI bridge)
+
+All PCI compliant devices must support the Vendor ID, Device ID, Command and Status, Revision ID, Class Code and Header Type fields (OSDev.org). Implementation of the other registers is optional, depending upon the device’s functionality (OSDev.org).
+
+## Base Address Registers
+
+Base Address Registers (BARs) can be used to hold memory addresses used by the device, or offsets for port addresses (OSDev.org). Typically, memory address BARs need to be located in physical ram while I/O space BARs can reside at any memory address (OSDEV.org). To distinguish them, it’s necessary to check the value of the lowest bit. Images 4 and 5 show the layout for both of them.
+
+![Mem_Space_Bar](https://user-images.githubusercontent.com/104535194/172528931-7ff28c0f-1c55-4740-b9cb-5429d3fc420f.png)
+
+Image 4: Memory space BAR layout
+
+![Mem_IO_BAR](https://user-images.githubusercontent.com/104535194/172528993-a0e6dd9d-a51e-4109-ba58-a374aeedaa3d.png)
+
+Image 5: I/O space BAR layout
+
+The Type field of the Memory Space BAR Layout specifies the size of the base register and where in memory it can be mapped (OSDev.org). If it has a value of 0x0 then the base register is 32-bits wide and can be mapped anywhere in the 32-bit Memory Space (OSDev.org). A value of 0x2 means the base register is 64-bits wide and can be mapped anywhere in the 64-bit Memory Space (A 64-bit base address register consumes 2 of the base address registers available) (OSDEV.org).
+
+## References
+[OSDev.org - PCI](https://wiki.osdev.org/PCI)
+
+--------------------------------------------------------------------------------------------
+
+[Return to Home](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki)
