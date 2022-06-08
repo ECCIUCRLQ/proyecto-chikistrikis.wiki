@@ -1,6 +1,6 @@
 ## PCI bus
 
-The PCI (Peripheral Component Interconnect) bus was defined to establish a high performance and low-cost local bus that would be used throughout several generation of products. It offers speeds of 132 MB/s (32-bit at 33 MHz) to 528 MB/s (64-bit at 66 MHz, its bus component and add-in card interference are processor independent. The main disadvantage of the PCI bus is the limited number of electrical loads it can drive. One PCI bus can drive a maximum of 10 loads. Also, it is important to mention that these devices are inherently little-endian, which means that all multiple byte fields have the least significant values at the lower addresses.
+The PCI (Peripheral Component Interconnect) bus was defined to establish a high performance and low-cost local bus that would be used throughout several generation of products. It offers speeds of 132 MB/s (32-bit at 33 MHz) to 528 MB/s (64-bit at 66 MHz.The bus component and add-in card interference are processor independent. The main disadvantage of the PCI bus is the limited number of electrical loads it can drive. One PCI bus can drive a maximum of 10 loads. Also, it is important to mention that these devices are inherently little-endian, which means that all multiple byte fields have the least significant values at the lower addresses.
 
 ## Configuration Space
 
