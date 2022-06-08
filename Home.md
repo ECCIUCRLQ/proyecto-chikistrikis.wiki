@@ -1,9 +1,11 @@
-Welcome to the Chikistrikis project wiki.
+Welcome to the project'S wiki.
 
 Here you can find important terms and concepts to understand our project.
 
 ## Contents
 
-[Bitmap Images](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/About-BMP-(Bitmap))
+[Bitmap images](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/About-BMP-(Bitmap))
+
+[PCI devices](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/PCI-devices)
 
 [Return to README](https://github.com/ECCIUCRLQ/proyecto-chikistrikis)
