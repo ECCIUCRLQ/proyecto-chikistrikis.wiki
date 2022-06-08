@@ -24,7 +24,7 @@ The **param** keyword must be used to declare the parameters.
     param BUFFER_SIZE = 256;
 
 ## Attributes
-To define an attribute manually in DML, it requires an attribute declaration, name, type and type configuration.
+To define an attribute manually in DML, it requires an attribute declaration, name, type, and type configuration.
 
 A simple attribute holds the value of different data types. It allows the attribute to be read and written without side effects.
 
