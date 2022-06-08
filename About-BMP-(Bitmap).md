@@ -60,3 +60,5 @@ Bitmap files are often stored in a RAW format, this means that information is st
  [Liesch, M. - THE BMP FILE FORMAT](http://www.ece.ualberta.ca/~elliott/ee552/studentAppNotes/2003_w/misc/bmp_file_format/bmp_file_format.htm)
 
  [Bourke, P. - A Beginners Guide to Bitmaps](http://paulbourke.net/dataformats/bitmaps/)
+
+[Return to Home](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki)
