@@ -1,4 +1,4 @@
-Welcome to the project'S wiki.
+Welcome to the project's wiki.
 
 Here you can find important terms and concepts to understand our project.
 
