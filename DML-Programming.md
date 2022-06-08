@@ -7,7 +7,7 @@ The class name is provide by the device statement at the beginning of the DML fi
     device my_device;
 
 ## Parameters
-Parameters are compile-time constant-valued object members, the value of the parameters can only be set once.
+Parameters are compile-time constant-valued object members and their value can only be set once.
 
 A parameter can be set to a value of any of the following types:
 
