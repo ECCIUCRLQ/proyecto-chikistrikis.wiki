@@ -1,6 +1,6 @@
 Welcome to the project's wiki.
 
-Here you can find important terms and concepts to understand our project.
+Here you can find important concepts and topics to understand our project.
 
 ## Contents
 
