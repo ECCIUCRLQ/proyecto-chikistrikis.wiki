@@ -67,3 +67,11 @@ In the following example we can observe a bank containing some registers, as wel
         register base_address_4 @ 0x20 is (no_base_address_32);
         register base_address_5 @ 0x24 is (no_base_address_32);
     }
+
+## References
+
+[Simics Model Builder User's Guide](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/blob/main/documents/Simics%20Model%20Builder%20User's%20Guide.pdf)
+
+--------------------------------------------------------------------------------------------
+
+[Return to Home](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki)
