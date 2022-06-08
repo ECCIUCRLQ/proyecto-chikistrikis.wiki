@@ -8,7 +8,7 @@ All PCI devices, excluding the host bus bridges, are required to provide 256 byt
 
 ## Configuration Space Access mechanism #1
 
-To access the configuration space, two 32-bit input/output (I/O) locations are used, the first location (0xCF8) is named CONFIG_ADDRESS, and the second (0xCFC) is called CONFIG_DATA. CONFIG_ADDRESS specifies the configuration address that is required to be accesses, while accesses to CONFIG_DATA will actually generate the configuration access and will transfer the data to or from the CONFIG_DATA register. The CONFIG_ADDRESS is a 32-bit register with the format shown on image 1.
+To access the configuration space, two 32-bit input/output (I/O) locations are used, the first location (0xCF8) is named CONFIG_ADDRESS and the second (0xCFC) is called CONFIG_DATA. CONFIG_ADDRESS specifies the configuration address that is required to be accesses, while accesses to CONFIG_DATA will actually generate the configuration access and will transfer the data to or from the CONFIG_DATA register. The CONFIG_ADDRESS is a 32-bit register with the format shown on image 1.
 
 <img width="544" alt="Config_adress" src="https://user-images.githubusercontent.com/104535194/172526913-cdaf896f-c92c-4292-bd97-3eda4092c97e.png">
 
