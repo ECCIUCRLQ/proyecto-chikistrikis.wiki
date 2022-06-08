@@ -10,4 +10,6 @@ Here you can find important concepts and topics to understand our project.
 
 * [DML Programming](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki/DML-Programming)
 
+-----------------------------------------------------------------------------------------------
+
 [Return to README](https://github.com/ECCIUCRLQ/proyecto-chikistrikis)
