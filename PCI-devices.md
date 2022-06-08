@@ -12,6 +12,7 @@ To access the configuration space, two 32-bit input/output (I/O) locations are u
 
 <img width="544" alt="Config_adress" src="https://user-images.githubusercontent.com/104535194/172526913-cdaf896f-c92c-4292-bd97-3eda4092c97e.png">
 
+
 Image 1: Format of CONFIG_ADDRESS
 
 Bit 31 is used to determine when accesses to CONFIG_DATA should be translated to configuration cycles. Bits 23 through 16 allow the configuration software to choose a specific PCI bus in the system. Bits 15 through 11 select the specific device on the PCI Bus. Bits 10 through 8 choose a specific function in a device (if it supports multiple functions). The least significant byte selects the offset into the 256-byte configuration space available through this method. Note: since all reads and writes must be both 32-bits and aligned to work on all implementations, the two lowest bits of CONFIG_ADRESS must always be zero.
