@@ -24,9 +24,9 @@ The **param** keyword must be used to declare the parameters.
     param BUFFER_SIZE = 256;
 
 ## Attributes
-To define an attribute manually in DML requires an attribute declaration, name, type and type configuration.
+To define an attribute manually in DML, it requires an attribute declaration, name, type and type configuration.
 
-A simple attribute holds the value of different data types and allows the attribute to be read and written without side effects.
+A simple attribute holds the value of different data types. It allows the attribute to be read and written without side effects.
 
     attribute input{
         param type = “s”;
@@ -38,20 +38,19 @@ Registers defined in DML files are automatically considered as object structure 
 
 The default behavior of registers is to return the register value when reading and set the register value when writing. It can be changed by implementing the read and write methods (Model Builder User’s Guide).
 
-In the next example it defines the size of the register as 4 which is mapped at offset 0x8 in his register bank.
+The following example defines the size of a register as 4 which is mapped at offset 0x8 in a register bank.
 
-    register size_of_bmp size 4 @ 0x8 { // Stores the size of the bmp archive.
-        is write;
+    register size_of_bmp size 4 @ 0x8 {
         param init_val = 0x0;
     }
 
 ## Banks
 
-DML uses registers and banks to model hardware registers.  The registers are mapped into their banks with an offset and a size, also banks can contain registers without an offset.
+DML uses registers and banks to model hardware registers.  The registers are mapped into their banks with an offset and a size. Also, banks can contain registers without an offset.
 
 An offset usually denotes the number of address locations added to a base address in order to get to a specific address.
 
-A bank is an abstraction that is used to group registers in DML, also it is defined by using the keyword **bank**. A device can have one or more banks.
+A bank is an abstraction that is used to group registers in DML, its defined by using the keyword **bank**. A device can have one or more banks.
 
 In the following example we can observe a bank containing some registers, as well as a parameter defined as a list for all base address registers.
 
