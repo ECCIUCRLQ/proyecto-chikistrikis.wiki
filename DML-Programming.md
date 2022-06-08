@@ -1,4 +1,4 @@
-In Simics, everything that is modeled, from devices to drivers, is done in C. To create a device in Simics, there are two options: create a C file with approximately 2000 lines of code, or use DML where those 2000 lines can be transformed to 200 lines of code. Knowing this, we can explain that DML functions like a translator to facilitate the creation of devices.
+In Simics, everything that is modeled (from devices to drivers) is done in C. To create a device in Simics, there are two options: create a C file with approximately 2000 lines of code, or use DML where those 2000 lines can be transformed to 200 lines of code. Knowing this, we can explain that DML functions like a translator to facilitate the creation of devices.
 
 DML takes care of the initialization of the modules automatically when they are loaded into Simics. Each DML file mentioned in the module’s Makefile defines a Simics class automatically (Model Builder User’s Guide).
 
