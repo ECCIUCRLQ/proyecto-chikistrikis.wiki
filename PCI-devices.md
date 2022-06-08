@@ -54,7 +54,7 @@ Image 5: I/O space BAR layout
 The Type field of the Memory Space BAR Layout specifies the size of the base register and where in memory it can be mapped (OSDev.org). If it has a value of 0x0 then the base register is 32-bits wide and can be mapped anywhere in the 32-bit Memory Space (OSDev.org). A value of 0x2 means the base register is 64-bits wide and can be mapped anywhere in the 64-bit Memory Space (A 64-bit base address register consumes 2 of the base address registers available) (OSDEV.org).
 
 ## References
-[OSDev.org - PCI](https://wiki.osdev.org/PCI)
+[OSDev.org. - PCI](https://wiki.osdev.org/PCI)
 
 --------------------------------------------------------------------------------------------
 
