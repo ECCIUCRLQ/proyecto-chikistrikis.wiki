@@ -9,6 +9,7 @@ A SIMD computing element executes the same operation on multiple data items simu
 ## Registers in AVX
 
 x86-64 processors that incorporated AVX use 16 256-wide registers named YMM0 - YMM15, the low order 128 bits correspond to a XMM register. This can be seen more clearly on image 1.
+
 <img width="382" alt="Registros XMM" src="https://user-images.githubusercontent.com/104535194/177020850-695f1c36-67d8-4794-8dd8-b3ec6a328974.png">
 
 Image 1: YMM and XMM registers
