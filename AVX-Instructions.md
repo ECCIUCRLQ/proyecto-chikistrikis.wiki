@@ -18,3 +18,9 @@ Image 1: YMM and XMM registers
 Most AVX instructions use a three-operand format that consists of two source operands and one destination operand. The general syntax that's employed for AVX instructions is InstrMnemonic DesOP,SrcOp1,SrcOp2.
 
 ## References
+[Modern X86 Assembly Language Programming](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/blob/main/documents/Modern_X86_Assembly_Language_Programming_Covers_X86_64_Bit%2C_Avx.pdf)
+
+
+--------------------------------------------------------------------------------------------
+
+[Return to Home](https://github.com/ECCIUCRLQ/proyecto-chikistrikis/wiki)
