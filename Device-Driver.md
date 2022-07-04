@@ -50,25 +50,36 @@ rmmod (module-name) - unload loadable kernel module
 
 # Implementing a PCI Device Driver
 
-Each PCI Device requires a basic set of registers, these are mapped to the memory of the device and are available for reading and writing.
+### Registers
+
+Each PCI Device requires a basic set of registers, these are mapped to the memory of the device and are available for reading and writing. (Kutkov, 2021).
 
 ### Important Registers
 
-Vendor ID and Device ID contain valid information about the hardware’s vendor.
+Vendor ID and Device ID contain valid information about the hardware’s vendor. (Kutkov, 2021).
 
-Command registers, these define some capabilities.
+Command registers, these define some capabilities. (Kutkov, 2021).
 
-Status register contains different events of the PCI bus and is filled by the hardware.
+Status register contains different events of the PCI bus and is filled by the hardware. (Kutkov, 2021).
 
-Class code contains the device class.
+Class code contains the device class. (Kutkov, 2021).
 
-Base Address Registers, these are used for Input/Output operations.
+Base Address Registers, these are used for Input/Output operations. (Kutkov, 2021).
+
+### Device Access
+
+The kernel provides instructions to access PCI configuration registers. (Kutkov, 2021).
+
+8, 16 and 32-bit data can be read and written. (Kutkov, 2021).
+
+To access the device memory we need to request the memory region, start and stop offsets, and then map the memory region to a pointer. (Kutkov, 2021).
+
 
 ### PCI Interrupts
 
-Hardware may generate interruptions on receiving data, errors, state changes, etc…
+Hardware may generate interruptions on receiving data, errors, state changes, etc… (Kutkov, 2021).
 
-There are two types of PCI interrupts, INTx, which are the old classic way, and MSI/MSI-X which are more modern and optimal than INTx.
+There are two types of PCI interrupts, INTx, which are the old classic way, and MSI/MSI-X which are more modern and optimal than INTx. (Kutkov, 2021).
 
 # References
 
@@ -81,3 +92,5 @@ There are two types of PCI interrupts, INTx, which are the old classic way, and 
 [Microsoft - What is a driver?](https://docs.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/what-is-a-driver-)
 
 [Oleg Kutkov - Simple Linux character device driver](https://olegkutkov.me/2018/03/14/simple-linux-character-device-driver/)
+
+[Oleg Kutkov - Writing a PCI device driver for Linux](https://olegkutkov.me/2021/01/07/writing-a-pci-device-driver-for-linux/)
