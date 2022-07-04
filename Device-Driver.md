@@ -23,14 +23,19 @@ In order to insert modules into the Linux kernel some libraries must be included
 ### PCI Driver Related
 
 <linux/module.h>
+
 <linux/pci.h>
 
 ### Character Device Related
 
 <linux/device.h>
+
 <linux/init.h>
+
 <linux/fs.h>
+
 <linux/cdev.h>
+
 <linux/uaccess.h>
 
 # Linux Kernel Commands
