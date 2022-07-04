@@ -48,6 +48,28 @@ modinfo (module-name) - displays information about a loaded kernel module
 
 rmmod (module-name) - unload loadable kernel module
 
+# Implementing a PCI Device Driver
+
+Each PCI Device requires a basic set of registers, these are mapped to the memory of the device and are available for reading and writing.
+
+### Important Registers
+
+Vendor ID and Device ID contain valid information about the hardware’s vendor.
+
+Command registers, these define some capabilities.
+
+Status register contains different events of the PCI bus and is filled by the hardware.
+
+Class code contains the device class.
+
+Base Address Registers, these are used for Input/Output operations.
+
+### PCI Interrupts
+
+Hardware may generate interruptions on receiving data, errors, state changes, etc…
+
+There are two types of PCI interrupts, INTx, which are the old classic way, and MSI/MSI-X which are more modern and optimal than INTx.
+
 # References
 
 [Edoceo - Module Commands](https://edoceo.com/sys/kernel-modules)
